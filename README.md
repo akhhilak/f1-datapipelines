@@ -87,8 +87,6 @@ Two SQL views, one for drivers and one for constructors. Each gives starts, poin
 
 ## Known issues
 
-- The silver results key leaves out car number and position, so it drops 74 valid results from 1950 to 1964, when some drivers drove more than one car in a race.
-- Wins, podiums and starts in the standings views include sprints. Official Grand Prix wins do not.
 - The pipeline reloads everything on each run. Incremental loading is not built yet.
 
 ## How to run it
